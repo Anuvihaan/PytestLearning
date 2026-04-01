@@ -1,0 +1,3 @@
+{'Content-Type': 'application/json', 'Cookie': 'token=838f9c419de39dd'}
+assert 405 == 201
+ +  where 405 = <Response [405]>.status_code
