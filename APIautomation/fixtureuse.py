@@ -1,5 +1,6 @@
 import pytest
 import requests
+import allure
 from conftest import test_create_token,test_create_booking
 
 
@@ -33,3 +34,13 @@ def test_put_request(test_create_token,test_create_booking):
     assert response.status_code == 200
     data = response.json()
     assert data["firstname"] == "Anu", "failed message - Incorrect firstname"
+
+
+
+#we can create as any testcases as we want
+def test_put_request1():
+    pass
+
+
+def test_put_request2():
+    pass

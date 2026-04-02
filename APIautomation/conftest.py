@@ -1,6 +1,9 @@
 import pytest
 import requests
+import allure
 
+
+#conftest can be used to create fixtures which can be used across the test cases
 @pytest.fixture
 def test_create_token():
     base_url = "https://restful-booker.herokuapp.com"
@@ -103,3 +106,6 @@ def test_put_request():
     return booking_id
    
 
+@pytest.fixture   
+def read_csv_file():
+    pass
